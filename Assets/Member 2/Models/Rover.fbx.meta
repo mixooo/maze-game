@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 2124bae476663bd4aa2a309742612a6f
+guid: 6d8a956e9e1be9e48aee94fd9593a35e
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -68,7 +68,7 @@ ModelImporter:
     secondaryUVMinLightmapResolution: 40
     secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
-    useFileScale: 1
+    useFileScale: 0
     strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
