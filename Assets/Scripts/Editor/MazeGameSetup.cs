@@ -48,7 +48,7 @@ public static class MazeGameSetup
 
         // ---------- Start menu ----------
         var start = MakePanel(root, "StartPanel", new Color(0.05f, 0.07f, 0.12f, 0.85f));
-        MakeText(start, "Title", "MAZE GAME", 120, center, new Vector2(0, 250), new Vector2(1700, 170), bold: true);
+        MakeText(start, "Title", "SPACE ROVER MAZE GAME", 100, center, new Vector2(0, 250), new Vector2(1700, 170), bold: true);
         MakeText(start, "Controls",
             "Arrow keys: move     Drag mouse: rotate camera     Scroll: zoom\n" +
             "Reach the target before the 60-second timer runs out!\n" +
